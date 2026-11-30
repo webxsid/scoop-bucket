@@ -11,3 +11,9 @@ scoop install crona
 OR 
 scoop install crona-beta
 ```
+
+Install omasiv (beta):
+
+```powershell
+scoop install omasiv-beta
+```
