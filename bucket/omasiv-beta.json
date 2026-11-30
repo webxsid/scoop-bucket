@@ -10,10 +10,5 @@
     }
   },
   "bin": "omasiv.exe",
-  "shortcuts": [
-    [
-      "omasiv.exe",
-      "omasiv"
-    ]
-  ]
+  "shortcuts": [["omasiv.exe", "omasiv"]]
 }
