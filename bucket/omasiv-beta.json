@@ -1,12 +1,12 @@
 {
-  "version": "0.0.1-beta.3",
+  "version": "0.0.1-beta.4",
   "description": "Write Markdown sites straight into their git repository",
   "homepage": "https://github.com/Omasiv/app",
   "license": "AGPL-3.0-or-later",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Omasiv/app/releases/download/v0.0.1-beta.3/omasiv_0.0.1-beta.3_windows_amd64.zip",
-      "hash": "d95f63a94aac1338d6246ce6de4afe6c49fe5e22d1f14674828a708ed493bee6"
+      "url": "https://github.com/Omasiv/app/releases/download/v0.0.1-beta.4/omasiv_0.0.1-beta.4_windows_amd64.zip",
+      "hash": "963d644c1244e1294ef1c5c7129aae4ba038e70de0620ef6c09db61dfa2a4876"
     }
   },
   "bin": "omasiv.exe",
