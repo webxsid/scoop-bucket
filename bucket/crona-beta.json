@@ -1,16 +1,16 @@
 {
-  "version": "1.10.0-beta.10",
+  "version": "1.10.0-beta.11",
   "description": "local-first work tracker for developers",
   "homepage": "https://crona.work",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/crona-app/crona/releases/download/v1.10.0-beta.10/crona-bundle-1.10.0-beta.10-windows-amd64.zip",
-      "hash": "8e0024a07a3b64d0f3f7b00b2ccab989f3bc6a57d65a3043a6060eb9cb045994"
+      "url": "https://github.com/crona-app/crona/releases/download/v1.10.0-beta.11/crona-bundle-1.10.0-beta.11-windows-amd64.zip",
+      "hash": "e2c459555e1626810096062930b9f699dd426bfa73a31f33a6dca84f29d64025"
     },
     "arm64": {
-      "url": "https://github.com/crona-app/crona/releases/download/v1.10.0-beta.10/crona-bundle-1.10.0-beta.10-windows-arm64.zip",
-      "hash": "905aee029d104c24726080fc00f1308cfac6804bb62781b574f439889186905e"
+      "url": "https://github.com/crona-app/crona/releases/download/v1.10.0-beta.11/crona-bundle-1.10.0-beta.11-windows-arm64.zip",
+      "hash": "5dd25170e4a2b36c97c60965c28479ad63a1545a38773888372a3f01b1e0d01d"
     }
   },
   "post_install": [
